@@ -1,0 +1,11 @@
+# Build artifacts
+/build/
+/ftserver
+/ftclient
+/test_unit
+*.exe
+*.o
+
+# Local scratch dirs used during manual testing
+/_dbg/
+/_edge/

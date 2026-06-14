@@ -1,0 +1,8 @@
+# Normalise line endings: this is a POSIX project, so all text files are stored
+# and checked out with LF, regardless of the contributor's platform. Without
+# this, a checkout on Linux could receive CRLF line endings that break the shell
+# test script and confuse GNU make.
+* text=auto eol=lf
+
+# Be explicit for shell scripts, which must be LF to run under /bin/sh or bash.
+*.sh text eol=lf
